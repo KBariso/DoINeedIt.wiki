@@ -15,7 +15,6 @@ Do I Need It?, is a wish list for users to compile a list of products that they 
 - Logged in users can add items to their wish list.
 - Logged in users can edit and delete products in their wish list.
 - Logged in users can be given an option to make their wish list public or private.
-- Logged in users can search up other public wish lists.
 
 ## 4. I Need It (Favorites List)
 - Logged in users can save their favorite items from wish lists
@@ -27,5 +26,8 @@ Do I Need It?, is a wish list for users to compile a list of products that they 
 - All users can see all comments from users on specific item.
 
 ## 6. Search
-- Logged in users can add fauxtags to their fauxtweets.
-- All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
+- Logged in users can search up other public wish lists.
+- Logged in users can add tags to their wishlists.
+- Logged in users can search tags to get wishlists that have that tag.
+- Logged in users can search items to get wishlists containing that item.
+- Searches will appear on the side of the screen so logged in user can see their wishlists while browsing others.
