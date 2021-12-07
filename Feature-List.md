@@ -31,3 +31,6 @@ Do I Need It?, is a wish list for users to compile a list of products that they 
 - Logged in users can search tags to get wishlists that have that tag.
 - Logged in users can search items to get wishlists containing that item.
 - Searches will appear on the side of the screen so logged in user can see their wishlists while browsing others.
+
+## 7. Wishlist Summary
+- Logged in users can see a summary of their wishlist (total cost, number of items, items that are already purchased)
