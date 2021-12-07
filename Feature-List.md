@@ -1,4 +1,4 @@
-MVP List
+# MVP List
 Do I Need It?, is a wish list for users to compile a list of products that they want/"need".
 
 1. New account creation, log in, log out, and guest/demo login
