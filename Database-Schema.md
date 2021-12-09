@@ -1,4 +1,4 @@
-
+![Database Schema](https://github.com/KBariso/DoINeedIt/blob/main/wiki_images/Screen%20Shot%202021-12-07%20at%206.56.33%20PM.png)
 
 ## Users
 | Column Name    | Datatype      | Constraints      |
