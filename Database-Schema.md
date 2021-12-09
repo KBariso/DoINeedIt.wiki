@@ -16,7 +16,7 @@
 | userId      | INTEGER     | NOT NULL, FK |
 | description | TEXT        |              |
 
-- `userId` references `users` table
+- `userId` references `Users` table
 - `isPublic` has default of `false`
 
 ## Comments
@@ -28,7 +28,7 @@
 | userId      | INTEGER   | NOT NULL, FK |
 | wishListId  | INTEGER   | NOT NULL, FK |
 
-- `userId` references `users` table
+- `userId` references `Users` table
 - `wishListId` references `wishLists` table
 
 ## Categories
@@ -49,8 +49,8 @@
 | wishListId  | INTEGER       | NOT NULL, FK |
 
 - `purchased` has default of `false`
-- `categoryId` references `categories` table
-- `wishListId` references `wishLists` table
+- `categoryId` references `Categories` table
+- `wishListId` references `WishLists` table
 
 ## Favorites
 | Column Name | Datatype | Constraints  |
@@ -59,5 +59,5 @@
 | itemId      | INTEGER  | NOT NULL, FK |
 | userId      | INTEGER  | NOT NULL, FK |
 
-- `itemId` references `itemId` table
-- `userId` references `users` table
+- `itemId` references `Items` table
+- `userId` references `Users` table
