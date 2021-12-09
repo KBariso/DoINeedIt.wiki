@@ -29,7 +29,7 @@
 | wishListId  | INTEGER   | NOT NULL, FK |
 
 - `userId` references `Users` table
-- `wishListId` references `wishLists` table
+- `wishListId` references `WishLists` table
 
 ## Categories
 | Column Name | Datatype    | Constraints  |
