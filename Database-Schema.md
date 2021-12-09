@@ -1,4 +1,4 @@
-![Database Schema](https://files.slack.com/files-pri/T03GU501J-F02PTR7SBKP/screen_shot_2021-12-07_at_6.56.33_pm.png)
+
 
 ## Users
 | Column Name    | Datatype      | Constraints      |
