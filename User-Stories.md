@@ -34,5 +34,33 @@
     - So that I can easily log out to keep my information secure.
 
 ## Wishlists
+- Create Wishlist 
+  - As a logged in user, I want to be able to create new Wishlists.
+  - When I'm on the /wishlists/new page:
+    - I can write and submit a new Wishlist. So that I can share the things I "need" with other users.
+
+- Viewing Wishlists
+  - As a logged in or logged out user, I want to be able to view a selection of the public Wishlists.
+
+    - When I'm on the /wishlists page:
+     - I can view the ten most recently posted Wishlists. So that I can read and interact with the public Wishlists.
+     - As a logged in or logged out user, I want to be able to view a specific WishList and its associated items and comments.
+
+    - When I'm on the /wishlists/:id page:
+     - I can view the content of the specific Wishlist, as well as the associated items, comments and Wishlist Summary(item count, total price of list, and if the item has been purchased). So that I can read and interact with the wants and needs of other users, and add my own comments.
+
+- Updating Wishlists
+  - As a logged in user, I want to be able to edit my Wishlist by clicking an Edit button associated with the Wishlist anywhere that Wishlist appears.
+   - When I'm on the /wishlists, /wishlists/:id, or /users/:id/wishlists pages:
+     - I can click "Edit" to make permanent changes to Wishlists I have posted. So that I can fix any errors or make appropriate changes I make in my Wishlists.
+
+- Deleting Wishlists
+  - As a logged in user, I want to be able to delete my Wishlists by clicking a Delete button associated with the Wishlist anywhere that Wishlist appears.
+  - When I'm on the /wishlists, /wishlists/:id, or /users/:id/wishlists pages:
+    - I can click "Delete" to permanently delete a Wishlist I have posted. So that when I no longer need or want a Wishlist, I can delete it. 
 
 ## Favorites
+ - As a logged in user, I want to be able to Favorite an item from any Wishlist.
+   - When I'm on the /wishlists, /wishlists/:id, or /users/:id/wishlists pages:
+     - I can click Favorite to add that item to my Favorites list. So that I can save that specific item.
+ 
