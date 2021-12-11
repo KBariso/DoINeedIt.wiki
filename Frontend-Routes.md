@@ -15,12 +15,21 @@ POST /signup
 ###`/`
 For logged out / new users, this page displays demo Wishlist, as well as a navigation bar with login/signup buttons. 
 
-For logged in userss  this page redirects to / ers/:id.wauxTweet has an update and delete button if it belongs to the currently logged in user. Logged in users can FauxLike the FauxTweets on this page.
+For logged in users this page redirects to /users/:id/wishlist
 
 GET /
 
+###`/wishlists`
+For logged in users this page displays the most recent public Wishlist, as well as a navigation bar with a logout button.
 
-POST /fauxtweets/:id/fauxlikes
-DELETE /fauxtweets/:id/fauxlikes
+GET /wishlists
+
+###`/wishlist/:id`
+For logged in users this page displays a specific Wishlist and it's contents, as well as a navigation bar with a logout button. Logged in users can post comments. If the Wishlist belongs to the user, this page will also display edit and delete buttons.  
+
+GET /wishlist/:id
+POST /wishlist/:id/comments
+POST /wishlist/:id/edit
+
 
 
