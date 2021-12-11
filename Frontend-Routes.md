@@ -1,30 +1,30 @@
-###`/login`
+### `/login`
 Log in page
 This page displays a log in form
 
 GET /login
 POST /login
 
-###`/signup`
+### `/signup`
 This page displays a signup form.
 
 Sign up page
 GET /signup
 POST /signup
 
-###`/`
+### `/`
 For logged out / new users, this page displays demo Wishlist, as well as a navigation bar with login/signup buttons. 
 
 For logged in users this page redirects to /users/:id/wishlist
 
 GET /
 
-###`/wishlists`
+### `/wishlists`
 For logged in users this page displays the most recent public Wishlist, as well as a navigation bar with a logout button.
 
 GET /wishlists
 
-###`/wishlist/:id`
+### `/wishlist/:id`
 For logged in users this page displays a specific Wishlist and it's contents, as well as a navigation bar with a logout button. Logged in users can post comments. If the Wishlist belongs to the user, this page will also display edit and delete buttons.  
 
 GET /wishlist/:id
