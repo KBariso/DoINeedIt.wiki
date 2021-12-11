@@ -1,6 +1,3 @@
-!!!! WIP
-
-
 # Users Stories
 
 ## Users
