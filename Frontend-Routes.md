@@ -1,7 +1,8 @@
-# User-facing routes
+# User-Facing Routes
 
-### `/login`
-Log in page
+## `/login`
+
+### Log in page
 This page displays a log in form
 
 GET /login
