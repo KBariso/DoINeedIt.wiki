@@ -41,7 +41,7 @@ For logged in users, this page displays a specific item and its contents. If the
 - DELETE /items/:id
 
 ## `/favorites/:id`
-For logged in users, this page displays a specific Wishlist and its contents, as well as a navigation bar with a logout button. This page will also display an edit button.
+For logged in users, this page displays a Favorites list and its contents, as well as a navigation bar with a logout button. This page will also display an edit button.
 
 - GET /favorites/:id
 - GET /favorites/:id/edit
