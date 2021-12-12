@@ -1,28 +1,27 @@
 ## API-Routes
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## `/wishlists`
-For logged in users, this page displays the most recent public Wishlists, as well as a navigation bar with a logout button.
+## Wishlists
+For logged in users, this page displays all public Wishlists. 
+A logged in user would be able to edit or delete one of their own Wishlists without causing a refresh/redirect.
 
-- GET /wishlists
+- GET /api/wishlists
+- GET /api/wishlist/:id
+- POST /api/wishlist/:id/comments
+- PUT /api/wishlist/:id
+- DELETE /api/wishlists/:id
 
-## `/wishlist/:id`
-For logged in users, this page displays a specific Wishlist and its contents, as well as a navigation bar with a logout button. Logged in users can post comments. If the Wishlist belongs to the user, this page will also display edit and delete buttons.  
+## Items
+For logged in users, this page displays a specific item and its contents. 
+A logged in user would be able to edit or delete an item without causing a refresh/redirect.
 
-- GET /wishlist/:id
-- POST /wishlist/:id/comments
-- POST /wishlist/:id/edit
+- GET /api/items/:id
+- PUT /api/items/:id
+- DELETE /api/items/:id
 
-## `/items/:id`
-For logged in users, this page displays a specific item and its contents. If the item belongs to the user this page will allow the user to edit an item. This page displays the item as well as a navigation bar with a logout button. An edit button and a delete button to allow the user to delete the item. 
+## Favorites
+For logged in users, this page displays a Favorites list and its contents.
+A logged in user would be able to edit their own Favorites list without causing a refresh/redirect.
 
-- GET /items/:id/edit
-- POST /items/:id/edit
-- DELETE /items/:id
-
-## `/favorites/:id`
-For logged in users, this page displays a specific Wishlist and its contents, as well as a navigation bar with a logout button. This page will also display an edit button.
-
-- GET /favorites/:id
-- GET /favorites/:id/edit
-- POST /favorites/:id
+- GET /api/favorites/:id
+- PUT /api/favorites/:id
