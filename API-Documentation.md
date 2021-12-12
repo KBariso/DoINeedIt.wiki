@@ -6,9 +6,9 @@ For logged in users, this page displays all public Wishlists.
 A logged in user would be able to edit or delete one of their own Wishlists without causing a refresh/redirect.
 
 - GET /api/wishlists
-- GET /api/wishlists/:id
-- POST /api/wishlists/:id/comments
-- PUT /api/wishlists/:id
+- GET /api/wishlist/:id
+- POST /api/wishlist/:id/comments
+- PUT /api/wishlist/:id
 - DELETE /api/wishlists/:id
 
 ## Comments
