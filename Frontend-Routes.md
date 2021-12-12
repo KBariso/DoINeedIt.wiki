@@ -26,15 +26,15 @@ For logged in users, this page displays the most recent public Wishlists, as wel
 
 - GET /wishlists
 
-## `/wishlist/:id`
+## `/wishlists/:id`
 For logged in users, this page displays a specific Wishlist and its contents, as well as a navigation bar with a logout button. Logged in users can post comments. If the Wishlist belongs to the user, this page will also display edit and delete buttons.  
 
-- GET /wishlist/:id
-- POST /wishlist/:id/comments
-- POST /wishlist/:id/edit
+- GET /wishlists/:id
+- POST /wishlists/:id/comments
+- POST /wishlists/:id/edit
 
 ## `/items/:id`
-For logged in users, this page displays a specific item and its contents. If the item belongs to the user this page will allow the user to edit an item. This page displays the item as well as a navigation bar with a logout button. An edit button and a delete button to allow the user to delete the item. 
+For logged in users, this page displays a specific item and its contents, as well as a navigation bar with a logout button. If the item belongs to the user, this page will also display an edit button which will allow the user to edit an item and a delete button to allow the user to delete the item. 
 
 - GET /items/:id/edit
 - POST /items/:id/edit
