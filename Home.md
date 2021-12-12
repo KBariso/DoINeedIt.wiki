@@ -1,6 +1,6 @@
 # Welcome to the DoINeedIt wiki!
 
-Do I Need It?, a Remember The Milk clone, is an application that allows users to create wishlists to compile a list of products that they want/"need".
+Do I Need It?, a [Remember The Milk](https://www.rememberthemilk.com/) clone, is an application that allows users to create wishlists to compile a list of products that they want/"need".
 
 ## [Feature List](https://github.com/KBariso/DoINeedIt/wiki/Feature-List)
 
