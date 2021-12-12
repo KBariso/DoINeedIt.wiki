@@ -11,6 +11,11 @@ A logged in user would be able to edit or delete one of their own Wishlists with
 - PUT /api/wishlist/:id
 - DELETE /api/wishlists/:id
 
+## Comments
+A logged in user may delete one of their own Wishlist comments, removing it from the list of visible Wishlist comments without causing a refresh/redirect.
+
+- DELETE /api/comments/:id
+
 ## Items
 For logged in users, this page displays a specific item and its contents. 
 A logged in user would be able to edit or delete an item without causing a refresh/redirect.
