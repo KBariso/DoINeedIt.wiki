@@ -34,7 +34,7 @@ For logged in users, this page displays a specific Wishlist and its contents, as
 - POST /wishlists/:id/edit
 
 ## `/items/:id`
-For logged in users, this page displays a specific item and its contents, as well as a navigation bar with a logout button. If the item belongs to the user, this page will also display an edit button which will allow the user to edit an item and a delete button to allow the user to delete the item. 
+For logged in users, this page displays a specific item and its contents, as well as a navigation bar with a logout button. If the item belongs to the user, this page will also display an edit button which will allow the user to edit the item and a delete button to allow the user to delete the item. 
 
 - GET /items/:id/edit
 - POST /items/:id/edit
