@@ -100,3 +100,11 @@
   - When I'm on the `/wishlists/:id` page:
     - I can click "Delete" to delete a comment.
       - So that I can remove comments I have posted.
+
+## Search
+
+### Searching Wishlists
+- As a logged in user, I want to be able to search public Wishlists by clicking a "Search" button.
+  - When I'm on any page as a logged in user:
+    - I can click the "Search" button to obtain a list of public Wishlists that match the search input.
+      - So that I can browse Wishlists posted by other users.
