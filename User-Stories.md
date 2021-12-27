@@ -27,7 +27,7 @@
 ### Log Out
 - As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   - While on any page of the site:
-    - I can log out of my account and be redirected to the /login page. 
+    - I can log out of my account and be redirected to the home page. 
       - So that I can easily log out to keep my information secure.
 
 ## Wishlists
@@ -35,18 +35,18 @@
 ### Create Wishlist 
 - As a logged in user, I want to be able to create new Wishlists.
   - When I'm on the `/wishlists/new` page:
-    - I can add items to and submit a new Wishlist. 
-      - So that I can remember and share the things I "need" with other users.
+    - I can add a name, description, and choose a privacy setting (public/private) for a new wishlist. 
+      - So that I can remember and/or share the things I need/want.
 
 ### Viewing Wishlists
-- As a logged in or logged out user, I want to be able to view a selection of public Wishlists.
+- As a logged in user, I want to be able to view a selection of public Wishlists.
   - When I'm on the `/wishlists` page:
-    - I can view the ten most recently posted public Wishlists. 
+    - I can view the most recently posted public Wishlists. 
       - So that I can read and interact with public Wishlists.
 
-- As a logged in or logged out user, I want to be able to view a specific WishList and its associated items and comments.
+- As a logged in user, I want to be able to view a specific WishList and its associated items and comments.
   - When I'm on the `/wishlists/:id` page:
-    - I can view the content of the specific Wishlist, as well as the associated items, comments, and Wishlist Summary(item count, total price of list, and which items have been purchased). 
+    - I can view the content of the specific Wishlist, as well as the associated items, comments, and Wishlist Summary(item count and total price of list). 
       - So that I can read and interact with the wants and needs of other users and add my own comments.
 
 ### Updating Wishlists  
@@ -61,9 +61,42 @@
     - I can click "Delete" to permanently delete a Wishlist I have posted. 
       - So that when I no longer need or want a Wishlist, I can delete it. 
 
-## Favorites
-- As a logged in user, I want to be able to "favorite" an item from any Wishlist.
-  - When I'm on the `/wishlists`, `/wishlists/:id`, or `/users/:id/wishlists` pages:
-    - I can click "Favorite" to add that item to my Favorites list. 
-      - So that I can save that specific item.
- 
+## Items
+
+### Adding Items
+- As a logged in user, I want to be able to add items to my Wishlists by clicking an "Add Item" button associated with the Wishlist.
+  - When I'm on the `/wishlists/:id/items` page:
+    - I can add a name, price, category, and link for an item.
+      - So that I can keep track of items I need/want.
+
+### Updating Items
+- As a logged in user, I want to be able to edit items on my Wishlists by clicking an "Edit Item" button associated with the Item.
+  - When I'm on the `/items/:id/edit` page:
+    - I can edit the name, price, category, purchased status, and link for an item.
+      - So that I can update items I have added to my Wishlists.
+
+### Deleting Items
+- As a logged in user, I want to be able to delete items on my Wishlists by clicking a "Delete Item" button associated with the Item.
+  - When I'm on the `/wishlists/:id` page:
+    - I can click "Delete" to delete an item.
+      - So that I can remove items I no longer need/want from my Wishlists.
+
+## Comments
+
+### Adding Comments
+- As a logged in user, I want to be able to add comments to public Wishlists by clicking a "Post Comment" button.
+  - When I'm on the `/wishlists/:id` page:
+    - I can add type a comment in a text box and click "Post Comment".
+      - So that I can share my thoughts with other users.
+
+### Updating Comments
+- As a logged in user, I want to be able to edit my comments on public Wishlists by clicking an "Edit Comment" button associated with the comment.
+  - When I'm on the `/wishlists/:id` page:
+    - I can edit the text for a comment.
+      - So that I can update comments I have posted.
+
+### Deleting Comments
+- As a logged in user, I want to be able to delete my comments on public Wishlists by clicking a "Delete Comment" button associated with the comment.
+  - When I'm on the `/wishlists/:id` page:
+    - I can click "Delete" to delete a comment.
+      - So that I can remove comments I have posted.
