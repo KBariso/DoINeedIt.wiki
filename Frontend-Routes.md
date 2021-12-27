@@ -32,21 +32,14 @@ For logged in users, this page displays a specific Wishlist and its contents, as
 - `GET /wishlists/:id`
 - `GET /wishlists/:id/edit`
 - `POST /wishlists/:id/comments`
-- `PUT /wishlists/:id`
+- `POST /wishlists/:id`
 
 ## `/items/:id`
 For logged in users, this page displays a specific item and its contents, as well as a navigation bar with a logout button. If the item belongs to the user, this page will also display an edit button which will allow the user to edit the item and a delete button to allow the user to delete the item. 
 
 - `GET /items/:id/edit`
-- `PUT /items/:id`
+- `POST /items/:id`
 - `DELETE /items/:id`
-
-## `/favorites/:id`
-For logged in users, this page displays a Favorites list and its contents, as well as a navigation bar with a logout button. This page will also display an edit button.
-
-- `GET /favorites/:id`
-- `GET /favorites/:id/edit`
-- `PUT /favorites/:id`
 
 
 
